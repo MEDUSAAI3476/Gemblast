@@ -2,7 +2,8 @@
   "name": "Gem Blast - Match 3 Puzzle",
   "short_name": "Gem Blast",
   "description": "A fun match-3 puzzle game with 500 levels!",
-  "start_url": "/index.html",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#1a0533",
@@ -10,13 +11,10 @@
   "categories": ["games", "puzzle"],
   "lang": "en",
   "icons": [
-    { "src": "ikon-72.png", "sizes": "72x72", "type": "image/png" },
-    { "src": "ikon-96.png", "sizes": "96x96", "type": "image/png" },
-    { "src": "ikon-128.png", "sizes": "128x128", "type": "image/png" },
-    { "src": "ikon-144.png", "sizes": "144x144", "type": "image/png" },
-    { "src": "ikon-152.png", "sizes": "152x152", "type": "image/png" },
-    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "ikon-384.png", "sizes": "384x384", "type": "image/png" },
-    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png" }
-  ]
+    { "src": "ikon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
 }
