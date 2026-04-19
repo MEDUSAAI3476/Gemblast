@@ -1,0 +1,20 @@
+{
+  "name": "Gem Blast - Match 3 Puzzle",
+  "short_name": "Gem Blast",
+  "description": "A fun match-3 puzzle game with 500 levels, power-ups, daily quests and achievements!",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a0533",
+  "theme_color": "#ff6fd8",
+  "categories": ["games", "puzzle"],
+  "lang": "en",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "icon.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "icon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
+}
